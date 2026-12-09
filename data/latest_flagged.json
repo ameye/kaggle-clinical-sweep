@@ -1,0 +1,1583 @@
+[
+ {
+  "id": 143318,
+  "slug": "enveda-CASMI26-molecule-id-mass-spectra",
+  "url": "https://www.kaggle.com/c/enveda-CASMI26-molecule-id-mass-spectra",
+  "title": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+  "host": "Enveda",
+  "brief": "Predict 2D chemical structures of small molecules detected in complex biological extracts",
+  "deadline": "2026-12-14",
+  "days_left": 5,
+  "open": true,
+  "teams": 7181,
+  "prize": "$50,000",
+  "tier": "B",
+  "keywords": [
+   "molecule",
+   "mass spectra"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 2435,
+  "slug": "hivprogression",
+  "url": "https://www.kaggle.com/c/hivprogression",
+  "title": "Predict HIV Progression",
+  "host": "Kaggle",
+  "brief": "This contest requires competitors to predict the likelihood that an HIV patient's infection will become less severe, given a small dataset and limited clinical information.",
+  "deadline": "2010-08-02",
+  "days_left": -5973,
+  "open": false,
+  "teams": 107,
+  "prize": "$500",
+  "tier": "A",
+  "keywords": [
+   "clinical",
+   "patient",
+   "HIV"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 2780,
+  "slug": "bioresponse",
+  "url": "https://www.kaggle.com/c/bioresponse",
+  "title": "Predicting a Biological Response",
+  "host": "Kaggle",
+  "brief": "Predict a biological response of molecules from their chemical properties",
+  "deadline": "2012-06-15",
+  "days_left": -5290,
+  "open": false,
+  "teams": 698,
+  "prize": "$20,000",
+  "tier": "B",
+  "keywords": [
+   "molecule"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 2935,
+  "slug": "pf2012",
+  "url": "https://www.kaggle.com/c/pf2012",
+  "title": "Practice Fusion Analyze This! 2012 - Prediction Challenge",
+  "host": "Kaggle",
+  "brief": "Start digging into electronic health records and submit your ideas for the most promising, impactful or interesting predictive modeling competitions",
+  "deadline": "2012-06-30",
+  "days_left": -5275,
+  "open": false,
+  "teams": 0,
+  "prize": "$10,500",
+  "tier": "A",
+  "keywords": [
+   "EHR"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 2954,
+  "slug": "pf2012-at",
+  "url": "https://www.kaggle.com/c/pf2012-at",
+  "title": "Practice Fusion Analyze This! 2012 - Open Challenge",
+  "host": "Kaggle",
+  "brief": "Start digging into electronic health records and submit your creative, insightful, and visually striking analyses.",
+  "deadline": "2012-09-10",
+  "days_left": -5203,
+  "open": false,
+  "teams": 0,
+  "prize": "$10,000",
+  "tier": "A",
+  "keywords": [
+   "EHR"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 2984,
+  "slug": "pf2012-diabetes",
+  "url": "https://www.kaggle.com/c/pf2012-diabetes",
+  "title": "Practice Fusion Diabetes Classification",
+  "host": "Kaggle",
+  "brief": "Identify patients diagnosed with Type 2 Diabetes",
+  "deadline": "2012-09-10",
+  "days_left": -5203,
+  "open": false,
+  "teams": 145,
+  "prize": "$10,000",
+  "tier": "A",
+  "keywords": [
+   "patient",
+   "diagnosis",
+   "diabetes"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 2975,
+  "slug": "MerckActivity",
+  "url": "https://www.kaggle.com/c/MerckActivity",
+  "title": "Merck Molecular Activity Challenge",
+  "host": "Kaggle",
+  "brief": "Help develop safe and effective medicines by predicting molecular activity.",
+  "deadline": "2012-10-16",
+  "days_left": -5167,
+  "open": false,
+  "teams": 236,
+  "prize": "$40,000",
+  "tier": "B",
+  "keywords": [
+   "molecule"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 3199,
+  "slug": "hospital",
+  "url": "https://www.kaggle.com/c/hospital",
+  "title": "GE Hospital Quest",
+  "host": "Kaggle",
+  "brief": "Think it\u2019s possible to make hospital visits hassle-free? GE does.",
+  "deadline": "2013-02-18",
+  "days_left": -5043,
+  "open": false,
+  "teams": 0,
+  "prize": "$100,000",
+  "tier": "A",
+  "keywords": [
+   "hospital"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 3300,
+  "slug": "predicting-parkinson-s-disease-progression-with-smartphone-data",
+  "url": "https://www.kaggle.com/c/predicting-parkinson-s-disease-progression-with-smartphone-data",
+  "title": "Predicting Parkinson's Disease Progression with Smartphone Data",
+  "host": "Kaggle",
+  "brief": "Can we objectively measure the symptoms of Parkinson\u2019s disease with a smartphone? We have the data to find out!",
+  "deadline": "2013-03-27",
+  "days_left": -5006,
+  "open": false,
+  "teams": 0,
+  "prize": "$10,000",
+  "tier": "A",
+  "keywords": [
+   "disease",
+   "Parkinson's"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 2496,
+  "slug": "hhp",
+  "url": "https://www.kaggle.com/c/hhp",
+  "title": "Heritage Health Prize",
+  "host": "Kaggle",
+  "brief": "Identify patients who will be admitted to a hospital within the next year using historical claims data. (Enter by 06:59:59 UTC Oct 4 2012)",
+  "deadline": "2013-04-04",
+  "days_left": -4998,
+  "open": false,
+  "teams": 1350,
+  "prize": "$500,000",
+  "tier": "A",
+  "keywords": [
+   "patient",
+   "hospital"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 3933,
+  "slug": "mlsp-2014-mri",
+  "url": "https://www.kaggle.com/c/mlsp-2014-mri",
+  "title": "MLSP 2014 Schizophrenia Classification Challenge",
+  "host": "Kaggle",
+  "brief": "Diagnose schizophrenia using multimodal features from MRI scans",
+  "deadline": "2014-07-20",
+  "days_left": -4525,
+  "open": false,
+  "teams": 313,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "diagnosis",
+   "MRI"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 3800,
+  "slug": "seizure-detection",
+  "url": "https://www.kaggle.com/c/seizure-detection",
+  "title": "UPenn and Mayo Clinic's Seizure Detection Challenge",
+  "host": "Kaggle",
+  "brief": "Detect seizures in intracranial EEG recordings",
+  "deadline": "2014-08-19",
+  "days_left": -4495,
+  "open": false,
+  "teams": 200,
+  "prize": "$8,000",
+  "tier": "A",
+  "keywords": [
+   "EEG",
+   "intracranial"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 3960,
+  "slug": "seizure-prediction",
+  "url": "https://www.kaggle.com/c/seizure-prediction",
+  "title": "American Epilepsy Society Seizure Prediction Challenge",
+  "host": "Kaggle",
+  "brief": "Predict seizures in intracranial EEG recordings",
+  "deadline": "2014-11-17",
+  "days_left": -4405,
+  "open": false,
+  "teams": 504,
+  "prize": "$25,000",
+  "tier": "A",
+  "keywords": [
+   "EEG",
+   "epilepsy",
+   "intracranial"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 4104,
+  "slug": "diabetic-retinopathy-detection",
+  "url": "https://www.kaggle.com/c/diabetic-retinopathy-detection",
+  "title": "Diabetic Retinopathy Detection",
+  "host": "Kaggle",
+  "brief": "Identify signs of diabetic retinopathy in eye images",
+  "deadline": "2015-07-27",
+  "days_left": -4153,
+  "open": false,
+  "teams": 660,
+  "prize": "$100,000",
+  "tier": "A",
+  "keywords": [
+   "diabetes"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 4477,
+  "slug": "grasp-and-lift-eeg-detection",
+  "url": "https://www.kaggle.com/c/grasp-and-lift-eeg-detection",
+  "title": "Grasp-and-Lift EEG Detection",
+  "host": "Kaggle",
+  "brief": "Identify hand motions from EEG recordings",
+  "deadline": "2015-08-31",
+  "days_left": -4118,
+  "open": false,
+  "teams": 378,
+  "prize": "$10,000",
+  "tier": "A",
+  "keywords": [
+   "EEG"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 4494,
+  "slug": "cervical-cancer-screening",
+  "url": "https://www.kaggle.com/c/cervical-cancer-screening",
+  "title": "Cervical Cancer Screening",
+  "host": "Genentech",
+  "brief": "Help prevent cervical cancer by identifying at-risk populations",
+  "deadline": "2016-02-01",
+  "days_left": -3964,
+  "open": false,
+  "teams": 40,
+  "prize": "$100,000",
+  "tier": "A",
+  "keywords": [
+   "cancer"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 4729,
+  "slug": "second-annual-data-science-bowl",
+  "url": "https://www.kaggle.com/c/second-annual-data-science-bowl",
+  "title": "Second Annual Data Science Bowl",
+  "host": "Booz Allen Hamilton",
+  "brief": "Transforming How We Diagnose Heart Disease",
+  "deadline": "2016-03-14",
+  "days_left": -3922,
+  "open": false,
+  "teams": 192,
+  "prize": "$200,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "diagnosis",
+   "disease",
+   "cardiovascular"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 5144,
+  "slug": "ultrasound-nerve-segmentation",
+  "url": "https://www.kaggle.com/c/ultrasound-nerve-segmentation",
+  "title": "Ultrasound Nerve Segmentation",
+  "host": "Kaggle",
+  "brief": "Identify nerve structures in ultrasound images of the neck",
+  "deadline": "2016-08-18",
+  "days_left": -3765,
+  "open": false,
+  "teams": 922,
+  "prize": "$100,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "ultrasound"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 5390,
+  "slug": "melbourne-university-seizure-prediction",
+  "url": "https://www.kaggle.com/c/melbourne-university-seizure-prediction",
+  "title": "Melbourne University AES/MathWorks/NIH Seizure Prediction",
+  "host": "Kaggle",
+  "brief": "Predict seizures in long-term human intracranial EEG recordings",
+  "deadline": "2016-12-01",
+  "days_left": -3660,
+  "open": false,
+  "teams": 477,
+  "prize": "$20,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "disease",
+   "EEG",
+   "intracranial"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 6004,
+  "slug": "data-science-bowl-2017",
+  "url": "https://www.kaggle.com/c/data-science-bowl-2017",
+  "title": "Data Science Bowl 2017",
+  "host": "Booz Allen Hamilton",
+  "brief": "Can you improve lung cancer detection?",
+  "deadline": "2017-04-12",
+  "days_left": -3528,
+  "open": false,
+  "teams": 1972,
+  "prize": "$1,000,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "cancer"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 6243,
+  "slug": "intel-mobileodt-cervical-cancer-screening",
+  "url": "https://www.kaggle.com/c/intel-mobileodt-cervical-cancer-screening",
+  "title": "Intel & MobileODT Cervical Cancer Screening",
+  "host": "Intel",
+  "brief": "Which cancer treatment will be most effective?",
+  "deadline": "2017-06-21",
+  "days_left": -3458,
+  "open": false,
+  "teams": 848,
+  "prize": "$100,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "cancer"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 6841,
+  "slug": "msk-redefining-cancer-treatment",
+  "url": "https://www.kaggle.com/c/msk-redefining-cancer-treatment",
+  "title": "Personalized Medicine: Redefining Cancer Treatment",
+  "host": "Kaggle",
+  "brief": "Predict the effect of Genetic Variants to enable Personalized Medicine",
+  "deadline": "2017-10-02",
+  "days_left": -3355,
+  "open": false,
+  "teams": 1386,
+  "prize": "$15,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "cancer"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 8089,
+  "slug": "data-science-bowl-2018",
+  "url": "https://www.kaggle.com/c/data-science-bowl-2018",
+  "title": "2018 Data Science Bowl",
+  "host": "Booz Allen Hamilton",
+  "brief": "Find the nuclei in divergent images to advance medical discovery",
+  "deadline": "2018-04-16",
+  "days_left": -3159,
+  "open": false,
+  "teams": 3634,
+  "prize": "$100,000",
+  "tier": "A",
+  "keywords": [
+   "medical"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 10338,
+  "slug": "rsna-pneumonia-detection-challenge",
+  "url": "https://www.kaggle.com/c/rsna-pneumonia-detection-challenge",
+  "title": "RSNA Pneumonia Detection Challenge",
+  "host": "Radiological Society of North America",
+  "brief": "Can you build an algorithm that automatically detects potential pneumonia cases?",
+  "deadline": "2018-10-31",
+  "days_left": -2961,
+  "open": false,
+  "teams": 1499,
+  "prize": "$30,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "radiology",
+   "respiratory"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 10418,
+  "slug": "human-protein-atlas-image-classification",
+  "url": "https://www.kaggle.com/c/human-protein-atlas-image-classification",
+  "title": "Human Protein Atlas Image Classification",
+  "host": "Human Protein Atlas",
+  "brief": "Classify subcellular protein patterns in human cells",
+  "deadline": "2019-01-10",
+  "days_left": -2890,
+  "open": false,
+  "teams": 2160,
+  "prize": "$37,000",
+  "tier": "B",
+  "keywords": [
+   "protein"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 11848,
+  "slug": "histopathologic-cancer-detection",
+  "url": "https://www.kaggle.com/c/histopathologic-cancer-detection",
+  "title": "Histopathologic Cancer Detection",
+  "host": "Kaggle",
+  "brief": "Identify metastatic tissue in histopathologic scans of lymph node sections",
+  "deadline": "2019-03-30",
+  "days_left": -2811,
+  "open": false,
+  "teams": 1149,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "cancer",
+   "histopathology"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 14313,
+  "slug": "champs-scalar-coupling",
+  "url": "https://www.kaggle.com/c/champs-scalar-coupling",
+  "title": "Predicting Molecular Properties",
+  "host": "CHAMPS (CHemistry And Mathematics in Phase Space)",
+  "brief": "Can you measure the magnetic interactions between a pair of atoms?",
+  "deadline": "2019-08-28",
+  "days_left": -2660,
+  "open": false,
+  "teams": 2737,
+  "prize": "$30,000",
+  "tier": "B",
+  "keywords": [
+   "molecule"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 14652,
+  "slug": "siim-acr-pneumothorax-segmentation",
+  "url": "https://www.kaggle.com/c/siim-acr-pneumothorax-segmentation",
+  "title": "SIIM-ACR Pneumothorax Segmentation",
+  "host": "Society for Imaging Informatics in Medicine (SIIM)",
+  "brief": "Identify Pneumothorax disease in chest x-rays",
+  "deadline": "2019-09-04",
+  "days_left": -2653,
+  "open": false,
+  "teams": 1475,
+  "prize": "$30,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "disease"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 14774,
+  "slug": "aptos2019-blindness-detection",
+  "url": "https://www.kaggle.com/c/aptos2019-blindness-detection",
+  "title": "APTOS 2019 Blindness Detection",
+  "host": "Asia Pacific Tele-Ophthalmology Society (APTOS)",
+  "brief": "Detect diabetic retinopathy to stop blindness before it's too late",
+  "deadline": "2019-09-07",
+  "days_left": -2650,
+  "open": false,
+  "teams": 2928,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "medical",
+   "diabetes",
+   "ophthalmology"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 13451,
+  "slug": "rsna-intracranial-hemorrhage-detection",
+  "url": "https://www.kaggle.com/c/rsna-intracranial-hemorrhage-detection",
+  "title": "RSNA Intracranial Hemorrhage Detection",
+  "host": "Radiological Society of North America",
+  "brief": "Identify acute intracranial hemorrhage and its subtypes",
+  "deadline": "2019-11-13",
+  "days_left": -2583,
+  "open": false,
+  "teams": 1345,
+  "prize": "$25,000",
+  "tier": "A",
+  "keywords": [
+   "radiology",
+   "intracranial"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 19539,
+  "slug": "covid19-global-forecasting-week-1",
+  "url": "https://www.kaggle.com/c/covid19-global-forecasting-week-1",
+  "title": "COVID19 Global Forecasting (Week 1)",
+  "host": "Kaggle",
+  "brief": "Forecast daily COVID-19 spread in regions around world",
+  "deadline": "2020-03-25",
+  "days_left": -2450,
+  "open": false,
+  "teams": 545,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "COVID"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 19548,
+  "slug": "covid19-local-us-ca-forecasting-week-1",
+  "url": "https://www.kaggle.com/c/covid19-local-us-ca-forecasting-week-1",
+  "title": "COVID19 Local US-CA Forecasting (Week 1)",
+  "host": "Kaggle",
+  "brief": "Forecast daily COVID-19 spread in California, USA",
+  "deadline": "2020-03-25",
+  "days_left": -2450,
+  "open": false,
+  "teams": 190,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "COVID"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 19702,
+  "slug": "covid19-global-forecasting-week-2",
+  "url": "https://www.kaggle.com/c/covid19-global-forecasting-week-2",
+  "title": "COVID19 Global Forecasting (Week 2)",
+  "host": "Kaggle",
+  "brief": "Forecast daily COVID-19 spread in regions around world",
+  "deadline": "2020-04-06",
+  "days_left": -2439,
+  "open": false,
+  "teams": 215,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "COVID"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 19853,
+  "slug": "covid19-global-forecasting-week-3",
+  "url": "https://www.kaggle.com/c/covid19-global-forecasting-week-3",
+  "title": "COVID19 Global Forecasting (Week 3)",
+  "host": "Kaggle",
+  "brief": "Forecast daily COVID-19 spread in regions around world",
+  "deadline": "2020-04-08",
+  "days_left": -2436,
+  "open": false,
+  "teams": 452,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "COVID"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 20010,
+  "slug": "covid19-global-forecasting-week-4",
+  "url": "https://www.kaggle.com/c/covid19-global-forecasting-week-4",
+  "title": "COVID19 Global Forecasting (Week 4)",
+  "host": "Kaggle",
+  "brief": "Forecast daily COVID-19 spread in regions around world",
+  "deadline": "2020-04-15",
+  "days_left": -2429,
+  "open": false,
+  "teams": 472,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "COVID"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 20475,
+  "slug": "covid19-global-forecasting-week-5",
+  "url": "https://www.kaggle.com/c/covid19-global-forecasting-week-5",
+  "title": "COVID19 Global Forecasting (Week 5)",
+  "host": "Kaggle",
+  "brief": "Forecast daily COVID-19 spread in regions around world",
+  "deadline": "2020-05-11",
+  "days_left": -2403,
+  "open": false,
+  "teams": 173,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "COVID"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 18647,
+  "slug": "prostate-cancer-grade-assessment",
+  "url": "https://www.kaggle.com/c/prostate-cancer-grade-assessment",
+  "title": "Prostate cANcer graDe Assessment (PANDA) Challenge",
+  "host": "PANDA Challenge",
+  "brief": "Prostate cancer diagnosis using the Gleason grading system",
+  "deadline": "2020-07-22",
+  "days_left": -2331,
+  "open": false,
+  "teams": 1010,
+  "prize": "$25,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "diagnosis",
+   "cancer"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 20604,
+  "slug": "osic-pulmonary-fibrosis-progression",
+  "url": "https://www.kaggle.com/c/osic-pulmonary-fibrosis-progression",
+  "title": "OSIC Pulmonary Fibrosis Progression",
+  "host": "Open Source Imaging Consortium (OSIC)",
+  "brief": "Predict lung function decline",
+  "deadline": "2020-10-06",
+  "days_left": -2255,
+  "open": false,
+  "teams": 2097,
+  "prize": "$55,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 22111,
+  "slug": "stanford-covid-vaccine",
+  "url": "https://www.kaggle.com/c/stanford-covid-vaccine",
+  "title": "OpenVaccine: COVID-19 mRNA Vaccine Degradation Prediction",
+  "host": "Stanford University",
+  "brief": "Urgent need to bring the COVID-19 vaccine to mass production",
+  "deadline": "2020-10-06",
+  "days_left": -2255,
+  "open": false,
+  "teams": 1636,
+  "prize": "$25,000",
+  "tier": "A",
+  "keywords": [
+   "COVID",
+   "vaccine"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 22307,
+  "slug": "rsna-str-pulmonary-embolism-detection",
+  "url": "https://www.kaggle.com/c/rsna-str-pulmonary-embolism-detection",
+  "title": "RSNA STR Pulmonary Embolism Detection",
+  "host": "Radiological Society of North America",
+  "brief": "Classify Pulmonary Embolism cases in chest CT scans",
+  "deadline": "2020-10-26",
+  "days_left": -2235,
+  "open": false,
+  "teams": 784,
+  "prize": "$30,000",
+  "tier": "A",
+  "keywords": [
+   "radiology"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 23870,
+  "slug": "ranzcr-clip-catheter-line-classification",
+  "url": "https://www.kaggle.com/c/ranzcr-clip-catheter-line-classification",
+  "title": "RANZCR CLiP - Catheter and Line Position Challenge",
+  "host": "Royal Australian & NZ College of Radiologists",
+  "brief": "Classify the presence and correct placement of tubes on chest x-rays to save lives",
+  "deadline": "2021-03-16",
+  "days_left": -2094,
+  "open": false,
+  "teams": 1547,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "radiology"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 24800,
+  "slug": "vinbigdata-chest-xray-abnormalities-detection",
+  "url": "https://www.kaggle.com/c/vinbigdata-chest-xray-abnormalities-detection",
+  "title": "VinBigData Chest X-ray Abnormalities Detection",
+  "host": "Vingroup Big Data Institute",
+  "brief": "Automatically localize and classify thoracic abnormalities from chest radiographs",
+  "deadline": "2021-03-30",
+  "days_left": -2080,
+  "open": false,
+  "teams": 1275,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "radiology",
+   "X-ray"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 22990,
+  "slug": "hubmap-kidney-segmentation",
+  "url": "https://www.kaggle.com/c/hubmap-kidney-segmentation",
+  "title": "HuBMAP - Hacking the Kidney",
+  "host": "InnovationDigi",
+  "brief": "Identify glomeruli in human kidney tissue images",
+  "deadline": "2021-05-10",
+  "days_left": -2039,
+  "open": false,
+  "teams": 1200,
+  "prize": "$60,000",
+  "tier": "A",
+  "keywords": [
+   "kidney"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 23823,
+  "slug": "hpa-single-cell-image-classification",
+  "url": "https://www.kaggle.com/c/hpa-single-cell-image-classification",
+  "title": "Human Protein Atlas - Single Cell Classification",
+  "host": "Human Protein Atlas",
+  "brief": "Find individual human cell differences in microscope images",
+  "deadline": "2021-05-11",
+  "days_left": -2038,
+  "open": false,
+  "teams": 757,
+  "prize": "$25,000",
+  "tier": "B",
+  "keywords": [
+   "protein"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 22422,
+  "slug": "bms-molecular-translation",
+  "url": "https://www.kaggle.com/c/bms-molecular-translation",
+  "title": "Bristol-Myers Squibb \u2013 Molecular Translation",
+  "host": "Bristol-Myers Squibb",
+  "brief": "Can you translate chemical images to text?",
+  "deadline": "2021-06-03",
+  "days_left": -2015,
+  "open": false,
+  "teams": 874,
+  "prize": "$50,000",
+  "tier": "B",
+  "keywords": [
+   "molecule"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 26680,
+  "slug": "siim-covid19-detection",
+  "url": "https://www.kaggle.com/c/siim-covid19-detection",
+  "title": "SIIM-FISABIO-RSNA COVID-19 Detection",
+  "host": "Society for Imaging Informatics in Medicine (SIIM)",
+  "brief": "Identify and localize COVID-19 abnormalities on chest radiographs",
+  "deadline": "2021-08-09",
+  "days_left": -1948,
+  "open": false,
+  "teams": 1305,
+  "prize": "$100,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "radiology",
+   "COVID"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 29653,
+  "slug": "rsna-miccai-brain-tumor-radiogenomic-classification",
+  "url": "https://www.kaggle.com/c/rsna-miccai-brain-tumor-radiogenomic-classification",
+  "title": "RSNA-MICCAI Brain Tumor Radiogenomic Classification",
+  "host": "Radiological Society of North America",
+  "brief": "Predict the status of a genetic biomarker important for brain cancer treatment",
+  "deadline": "2021-10-15",
+  "days_left": -1881,
+  "open": false,
+  "teams": 1555,
+  "prize": "$30,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "cancer",
+   "radiology"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 29594,
+  "slug": "ventilator-pressure-prediction",
+  "url": "https://www.kaggle.com/c/ventilator-pressure-prediction",
+  "title": "Google Brain - Ventilator Pressure Prediction",
+  "host": "Google Brain",
+  "brief": "Simulate a ventilator connected to a sedated patient's lung",
+  "deadline": "2021-11-03",
+  "days_left": -1862,
+  "open": false,
+  "teams": 2605,
+  "prize": "$7,500",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "patient"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 30201,
+  "slug": "sartorius-cell-instance-segmentation",
+  "url": "https://www.kaggle.com/c/sartorius-cell-instance-segmentation",
+  "title": "Sartorius - Cell Instance Segmentation",
+  "host": "Sartorius",
+  "brief": "Detect single neuronal cells in microscopy images",
+  "deadline": "2021-12-30",
+  "days_left": -1805,
+  "open": false,
+  "teams": 1505,
+  "prize": "$75,000",
+  "tier": "B",
+  "keywords": [
+   "cell imaging"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 33607,
+  "slug": "nbme-score-clinical-patient-notes",
+  "url": "https://www.kaggle.com/c/nbme-score-clinical-patient-notes",
+  "title": "NBME - Score Clinical Patient Notes",
+  "host": "National Board of Medical Examiners",
+  "brief": "Identify Key Phrases in Patient Notes from Medical Licensing Exams",
+  "deadline": "2022-05-03",
+  "days_left": -1681,
+  "open": false,
+  "teams": 1471,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "clinical",
+   "medical",
+   "patient"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 27923,
+  "slug": "uw-madison-gi-tract-image-segmentation",
+  "url": "https://www.kaggle.com/c/uw-madison-gi-tract-image-segmentation",
+  "title": "UW-Madison GI Tract Image Segmentation",
+  "host": "UW Madison",
+  "brief": "Track healthy organs in medical scans to improve cancer treatment",
+  "deadline": "2022-07-14",
+  "days_left": -1609,
+  "open": false,
+  "teams": 1548,
+  "prize": "$25,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "cancer"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 37333,
+  "slug": "mayo-clinic-strip-ai",
+  "url": "https://www.kaggle.com/c/mayo-clinic-strip-ai",
+  "title": "Mayo Clinic - STRIP AI",
+  "host": "Mayo Clinic",
+  "brief": "Image Classification of Stroke Blood Clot Origin",
+  "deadline": "2022-10-05",
+  "days_left": -1526,
+  "open": false,
+  "teams": 888,
+  "prize": "$10,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "stroke"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 36363,
+  "slug": "rsna-2022-cervical-spine-fracture-detection",
+  "url": "https://www.kaggle.com/c/rsna-2022-cervical-spine-fracture-detection",
+  "title": "RSNA 2022 Cervical Spine Fracture Detection",
+  "host": "Radiological Society of North America",
+  "brief": "Identify cervical fractures from scans",
+  "deadline": "2022-10-27",
+  "days_left": -1504,
+  "open": false,
+  "teams": 883,
+  "prize": "$30,000",
+  "tier": "A",
+  "keywords": [
+   "radiology",
+   "fracture",
+   "spine"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 38128,
+  "slug": "open-problems-multimodal",
+  "url": "https://www.kaggle.com/c/open-problems-multimodal",
+  "title": "Open Problems - Multimodal Single-Cell Integration",
+  "host": "Open Problems in Single-Cell Analysis",
+  "brief": "Predict how DNA, RNA & protein measurements co-vary in single cells",
+  "deadline": "2022-11-15",
+  "days_left": -1485,
+  "open": false,
+  "teams": 1220,
+  "prize": "$25,000",
+  "tier": "B",
+  "keywords": [
+   "protein",
+   "genomics",
+   "gene expression"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 44630,
+  "slug": "playground-series-s3e2",
+  "url": "https://www.kaggle.com/c/playground-series-s3e2",
+  "title": "Binary Classification with a Tabular Stroke Prediction Dataset",
+  "host": "Kaggle",
+  "brief": "Playground Series - Season 3, Episode 2",
+  "deadline": "2023-01-16",
+  "days_left": -1423,
+  "open": false,
+  "teams": 770,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "stroke"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 39272,
+  "slug": "rsna-breast-cancer-detection",
+  "url": "https://www.kaggle.com/c/rsna-breast-cancer-detection",
+  "title": "RSNA Screening Mammography Breast Cancer Detection",
+  "host": "Radiological Society of North America",
+  "brief": "Find breast cancers in screening mammograms",
+  "deadline": "2023-02-27",
+  "days_left": -1381,
+  "open": false,
+  "teams": 1687,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "cancer",
+   "radiology",
+   "mammography"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 49200,
+  "slug": "playground-series-s3e12",
+  "url": "https://www.kaggle.com/c/playground-series-s3e12",
+  "title": "Binary Classification with a Tabular Kidney Stone Prediction Dataset",
+  "host": "Kaggle",
+  "brief": "Playground Series - Season 3, Episode 12",
+  "deadline": "2023-04-17",
+  "days_left": -1332,
+  "open": false,
+  "teams": 1088,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "kidney"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 49201,
+  "slug": "playground-series-s3e13",
+  "url": "https://www.kaggle.com/c/playground-series-s3e13",
+  "title": "Classification with a Tabular Vector Borne Disease Dataset",
+  "host": "Kaggle",
+  "brief": "Playground Series - Season 3, Episode 13",
+  "deadline": "2023-05-01",
+  "days_left": -1318,
+  "open": false,
+  "teams": 934,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "disease"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 37794,
+  "slug": "amp-parkinsons-disease-progression-prediction",
+  "url": "https://www.kaggle.com/c/amp-parkinsons-disease-progression-prediction",
+  "title": "AMP\u00ae-Parkinson's Disease Progression Prediction",
+  "host": "AMP\u00ae-PD",
+  "brief": "Use protein and peptide data measurements from Parkinson's Disease patients to predict progression of the disease.",
+  "deadline": "2023-05-18",
+  "days_left": -1301,
+  "open": false,
+  "teams": 1805,
+  "prize": "$60,000",
+  "tier": "A",
+  "keywords": [
+   "patient",
+   "disease",
+   "Parkinson's"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 41880,
+  "slug": "tlvmc-parkinsons-freezing-gait-prediction",
+  "url": "https://www.kaggle.com/c/tlvmc-parkinsons-freezing-gait-prediction",
+  "title": "Parkinson's Freezing of Gait Prediction",
+  "host": " THE MICHAEL J. FOX FOUNDATION  ",
+  "brief": "Event detection from wearable sensor data",
+  "deadline": "2023-06-08",
+  "days_left": -1280,
+  "open": false,
+  "teams": 1379,
+  "prize": "$100,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "Parkinson's",
+   "wearables",
+   "gait"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 52279,
+  "slug": "hubmap-hacking-the-human-vasculature",
+  "url": "https://www.kaggle.com/c/hubmap-hacking-the-human-vasculature",
+  "title": "HuBMAP - Hacking the Human Vasculature",
+  "host": "HuBMAP",
+  "brief": "Segment instances of microvascular structures from healthy human kidney tissue slides.",
+  "deadline": "2023-07-31",
+  "days_left": -1227,
+  "open": false,
+  "teams": 1021,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "kidney"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 52254,
+  "slug": "rsna-2023-abdominal-trauma-detection",
+  "url": "https://www.kaggle.com/c/rsna-2023-abdominal-trauma-detection",
+  "title": "RSNA 2023 Abdominal Trauma Detection",
+  "host": "Radiological Society of North America",
+  "brief": "Detect and classify traumatic abdominal injuries",
+  "deadline": "2023-10-15",
+  "days_left": -1151,
+  "open": false,
+  "teams": 1125,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "radiology"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 59094,
+  "slug": "open-problems-single-cell-perturbations",
+  "url": "https://www.kaggle.com/c/open-problems-single-cell-perturbations",
+  "title": "Open Problems \u2013 Single-Cell Perturbations",
+  "host": "Open Problems in Single-Cell Analysis",
+  "brief": "Predict how small molecules change gene expression in different cell types",
+  "deadline": "2023-11-30",
+  "days_left": -1105,
+  "open": false,
+  "teams": 1097,
+  "prize": "$100,000",
+  "tier": "B",
+  "keywords": [
+   "molecule",
+   "gene expression",
+   "cell imaging"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 53666,
+  "slug": "child-mind-institute-detect-sleep-states",
+  "url": "https://www.kaggle.com/c/child-mind-institute-detect-sleep-states",
+  "title": "Child Mind Institute - Detect Sleep States",
+  "host": "Child Mind Institute",
+  "brief": "Detect sleep onset and wake from wrist-worn accelerometer data",
+  "deadline": "2023-12-05",
+  "days_left": -1100,
+  "open": false,
+  "teams": 1877,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "sleep"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 51294,
+  "slug": "stanford-ribonanza-rna-folding",
+  "url": "https://www.kaggle.com/c/stanford-ribonanza-rna-folding",
+  "title": "Stanford Ribonanza RNA Folding",
+  "host": "Stanford University",
+  "brief": "Create a model that predicts the structures of any RNA molecule",
+  "deadline": "2023-12-07",
+  "days_left": -1098,
+  "open": false,
+  "teams": 755,
+  "prize": "$100,000",
+  "tier": "B",
+  "keywords": [
+   "molecule",
+   "genomics",
+   "RNA folding"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 41875,
+  "slug": "cafa-5-protein-function-prediction",
+  "url": "https://www.kaggle.com/c/cafa-5-protein-function-prediction",
+  "title": "CAFA 5 Protein Function Prediction",
+  "host": "Critical Assessment of Functional Annotation",
+  "brief": "Predict the biological function of a protein",
+  "deadline": "2023-12-20",
+  "days_left": -1085,
+  "open": false,
+  "teams": 1625,
+  "prize": "$50,000",
+  "tier": "B",
+  "keywords": [
+   "protein"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 45867,
+  "slug": "UBC-OCEAN",
+  "url": "https://www.kaggle.com/c/UBC-OCEAN",
+  "title": "UBC Ovarian Cancer Subtype Classification and Outlier Detection (UBC-OCEAN)",
+  "host": "UBC",
+  "brief": "Navigating Ovarian Cancer: Unveiling Common Histotypes and Unearthing Rare Variants",
+  "deadline": "2024-01-03",
+  "days_left": -1071,
+  "open": false,
+  "teams": 1326,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "cancer"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 61446,
+  "slug": "blood-vessel-segmentation",
+  "url": "https://www.kaggle.com/c/blood-vessel-segmentation",
+  "title": "SenNet + HOA - Hacking the Human Vasculature in 3D",
+  "host": "SenNet + HOA",
+  "brief": "Segment vasculature in 3D scans of human kidney",
+  "deadline": "2024-02-06",
+  "days_left": -1037,
+  "open": false,
+  "teams": 1149,
+  "prize": "$80,000",
+  "tier": "A",
+  "keywords": [
+   "kidney"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 68479,
+  "slug": "playground-series-s4e2",
+  "url": "https://www.kaggle.com/c/playground-series-s4e2",
+  "title": "Multi-Class Prediction of Obesity Risk",
+  "host": "Kaggle",
+  "brief": "Playground Series - Season 4, Episode 2",
+  "deadline": "2024-02-29",
+  "days_left": -1014,
+  "open": false,
+  "teams": 3587,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "public health"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 67356,
+  "slug": "leash-BELKA",
+  "url": "https://www.kaggle.com/c/leash-BELKA",
+  "title": "NeurIPS 2024 - Predict New Medicines with BELKA",
+  "host": "Leash Bio",
+  "brief": "Predict small molecule-protein interactions using the Big Encoded Library for Chemical Assessment (BELKA)",
+  "deadline": "2024-07-08",
+  "days_left": -884,
+  "open": false,
+  "teams": 1950,
+  "prize": "$50,000",
+  "tier": "B",
+  "keywords": [
+   "protein",
+   "molecule"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 63056,
+  "slug": "isic-2024-challenge",
+  "url": "https://www.kaggle.com/c/isic-2024-challenge",
+  "title": "ISIC 2024 - Skin Cancer Detection with 3D-TBP",
+  "host": "International Skin Imaging Collaboration (ISIC)",
+  "brief": "Identify cancers among skin lesions cropped from 3D total body photographs",
+  "deadline": "2024-09-06",
+  "days_left": -824,
+  "open": false,
+  "teams": 2739,
+  "prize": "$80,000",
+  "tier": "A",
+  "keywords": [
+   "cancer",
+   "dermatology"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 71549,
+  "slug": "rsna-2024-lumbar-spine-degenerative-classification",
+  "url": "https://www.kaggle.com/c/rsna-2024-lumbar-spine-degenerative-classification",
+  "title": "RSNA 2024 Lumbar Spine Degenerative Classification",
+  "host": "Radiological Society of North America",
+  "brief": "Classify lumbar spine degenerative conditions",
+  "deadline": "2024-10-08",
+  "days_left": -792,
+  "open": false,
+  "teams": 1874,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "radiology",
+   "spine"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 84895,
+  "slug": "playground-series-s4e11",
+  "url": "https://www.kaggle.com/c/playground-series-s4e11",
+  "title": "Exploring Mental Health Data",
+  "host": "Kaggle",
+  "brief": "Playground Series - Season 4, Episode 11",
+  "deadline": "2024-11-30",
+  "days_left": -739,
+  "open": false,
+  "teams": 2685,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "mental health"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 70942,
+  "slug": "equity-post-HCT-survival-predictions",
+  "url": "https://www.kaggle.com/c/equity-post-HCT-survival-predictions",
+  "title": "CIBMTR - Equity in post-HCT Survival Predictions",
+  "host": "CIBMTR",
+  "brief": "Improve prediction of transplant survival rates equitably for allogeneic HCT patients",
+  "deadline": "2025-03-05",
+  "days_left": -644,
+  "open": false,
+  "teams": 3325,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare",
+   "patient"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 87793,
+  "slug": "stanford-rna-3d-folding",
+  "url": "https://www.kaggle.com/c/stanford-rna-3d-folding",
+  "title": "Stanford RNA 3D Folding",
+  "host": "Stanford University",
+  "brief": "Solve RNA structure prediction, one of biology's remaining grand challenges",
+  "deadline": "2025-09-24",
+  "days_left": -441,
+  "open": false,
+  "teams": 1516,
+  "prize": "$75,000",
+  "tier": "B",
+  "keywords": [
+   "genomics"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 99552,
+  "slug": "rsna-intracranial-aneurysm-detection",
+  "url": "https://www.kaggle.com/c/rsna-intracranial-aneurysm-detection",
+  "title": "RSNA Intracranial Aneurysm Detection",
+  "host": "Radiological Society of North America",
+  "brief": "Detect the presence and location of intracranial aneurysms in multimodal imaging data",
+  "deadline": "2025-10-14",
+  "days_left": -421,
+  "open": false,
+  "teams": 1147,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "radiology",
+   "intracranial"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 91723,
+  "slug": "playground-series-s5e12",
+  "url": "https://www.kaggle.com/c/playground-series-s5e12",
+  "title": "Diabetes Prediction Challenge",
+  "host": "Kaggle",
+  "brief": "Playground Series - Season 5, Episode 12",
+  "deadline": "2025-12-31",
+  "days_left": -343,
+  "open": false,
+  "teams": 4206,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "diabetes"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 97984,
+  "slug": "physionet-ecg-image-digitization",
+  "url": "https://www.kaggle.com/c/physionet-ecg-image-digitization",
+  "title": "PhysioNet - Digitization of ECG Images",
+  "host": "PhysioNet",
+  "brief": "Extract the ECG time-series data from scans and photographs of paper printouts of the ECGs.",
+  "deadline": "2026-01-22",
+  "days_left": -321,
+  "open": false,
+  "teams": 1424,
+  "prize": "$50,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "ECG"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 118534,
+  "slug": "med-gemma-impact-challenge",
+  "url": "https://www.kaggle.com/c/med-gemma-impact-challenge",
+  "title": "The MedGemma Impact Challenge",
+  "host": "Google Research",
+  "brief": "Build human-centered AI applications with MedGemma and other open models from Google\u2019s Health AI Developer Foundations (HAI-DEF).",
+  "deadline": "2026-02-24",
+  "days_left": -288,
+  "open": false,
+  "teams": 866,
+  "prize": "$100,000",
+  "tier": "A",
+  "keywords": [
+   "healthcare"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 125192,
+  "slug": "playground-series-s6e2",
+  "url": "https://www.kaggle.com/c/playground-series-s6e2",
+  "title": "Predicting Heart Disease",
+  "host": "Kaggle",
+  "brief": "Playground Series - Season 6 Episode 2",
+  "deadline": "2026-02-28",
+  "days_left": -284,
+  "open": false,
+  "teams": 4370,
+  "prize": "",
+  "tier": "A",
+  "keywords": [
+   "disease",
+   "cardiovascular"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 118765,
+  "slug": "stanford-rna-3d-folding-2",
+  "url": "https://www.kaggle.com/c/stanford-rna-3d-folding-2",
+  "title": "Stanford RNA 3D Folding Part 2",
+  "host": "Stanford University",
+  "brief": "Solve RNA structure prediction, one of biology's remaining grand challenges",
+  "deadline": "2026-03-25",
+  "days_left": -259,
+  "open": false,
+  "teams": 1867,
+  "prize": "$75,000",
+  "tier": "B",
+  "keywords": [
+   "genomics"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 113558,
+  "slug": "recodai-luc-scientific-image-forgery-detection",
+  "url": "https://www.kaggle.com/c/recodai-luc-scientific-image-forgery-detection",
+  "title": "Recod.ai/LUC - Scientific Image Forgery Detection",
+  "host": "Recod.AI",
+  "brief": "Develop methods that can accurately detect and segment copy-move forgeries within biomedical research images.",
+  "deadline": "2026-04-22",
+  "days_left": -231,
+  "open": false,
+  "teams": 1564,
+  "prize": "$55,000",
+  "tier": "B",
+  "keywords": [
+   "bioinformatics"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 116062,
+  "slug": "cafa-6-protein-function-prediction",
+  "url": "https://www.kaggle.com/c/cafa-6-protein-function-prediction",
+  "title": "CAFA 6 Protein Function Prediction",
+  "host": "Critical Assessment of Functional Annotation",
+  "brief": "Predict the biological function of a protein",
+  "deadline": "2026-06-01",
+  "days_left": -191,
+  "open": false,
+  "teams": 2259,
+  "prize": "$50,000",
+  "tier": "B",
+  "keywords": [
+   "protein"
+  ],
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": 154281,
+  "slug": "rsna-knee-abnormality-detection",
+  "url": "https://www.kaggle.com/c/rsna-knee-abnormality-detection",
+  "title": "RSNA Knee Abnormality Detection",
+  "host": "Radiological Society of North America",
+  "brief": "Create a model that can detect knee abnormalities based on multimodal imaging data",
+  "deadline": "2026-10-22",
+  "days_left": -48,
+  "open": false,
+  "teams": 6299,
+  "prize": "$77,000",
+  "tier": "A",
+  "keywords": [
+   "medical",
+   "radiology"
+  ],
+  "first_seen": "2026-12-09"
+ }
+]
