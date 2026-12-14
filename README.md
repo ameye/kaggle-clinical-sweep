@@ -20,7 +20,14 @@ Weekly sweep of kaggle.com for clinically relevant competitions, delivered as a 
 ./run.sh                  # full sweep -> PDF
 ./run.sh --no-pdf         # data only
 ./run.sh --months 6       # shorter "recently closed" window
+./run.sh --prize-only     # summary restricted to cash-prize competitions (weekly brief)
 ```
+
+`--prize-only` restricts the JSON summary's `clinical`, `biomedical`, `open` and `open_prize`
+fields to competitions carrying a cash prize, and adds `prize_backed` plus `open_prize` (the open
+ones, sorted by days left). The filter lives here rather than in the cron prompt because a prompt
+instruction is re-derived by an agent on every run, and the agent's helper-script writes were being
+rejected outside its write-safe root.
 
 Interpreter: `/opt/data/venv-bspc/bin/python` (PyMuPDF 2.2 renders the PDF; reportlab is not installed).
 

@@ -465,6 +465,8 @@ def main():
     ap.add_argument("--months", type=int, default=24, help="recently-closed window")
     ap.add_argument("--no-pdf", action="store_true")
     ap.add_argument("--out", default=None, help="PDF output path override")
+    ap.add_argument("--prize-only", action="store_true",
+                    help="summarise only competitions carrying a cash prize (the weekly brief asks for these)")
     args = ap.parse_args()
 
     DATA.mkdir(exist_ok=True)
@@ -549,14 +551,26 @@ def main():
         )
     )
 
+    # --prize-only: the weekly brief asks for money-backed competitions only. Doing it here
+    # rather than in the agent prompt keeps the filter deterministic and stops the agent
+    # writing helper scripts into a scratch directory it cannot write to.
+    sel = [r for r in rows if r["prize"]] if args.prize_only else rows
     print(
         json.dumps(
             {
                 "scanned": len(raw),
                 "flagged": len(rows),
-                "clinical": sum(1 for r in rows if r["tier"] == "A"),
-                "biomedical": sum(1 for r in rows if r["tier"] == "B"),
-                "open": sum(1 for r in rows if r["open"]),
+                "prize_backed": sum(1 for r in rows if r["prize"]),
+                "clinical": sum(1 for r in sel if r["tier"] == "A"),
+                "biomedical": sum(1 for r in sel if r["tier"] == "B"),
+                "open": sum(1 for r in sel if r["open"]),
+                "open_prize": [
+                    {"title": r["title"], "url": r["url"], "deadline": r["deadline"],
+                     "days_left": r["days_left"], "prize": r["prize"],
+                     "teams": r["teams"], "tier": r["tier"]}
+                    for r in sorted(sel, key=lambda x: (x["days_left"] is None, x["days_left"] or 0))
+                    if r["open"]
+                ] if args.prize_only else [],
                 "new": len(new_ids),
                 "pdf": str(pdf_path) if not args.no_pdf else None,
                 "pages": pages,
